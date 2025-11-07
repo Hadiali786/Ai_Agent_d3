@@ -1,0 +1,6 @@
+streamlit
+python-dotenv
+groq
+requests
+serpapi
+duckduckgo-search
